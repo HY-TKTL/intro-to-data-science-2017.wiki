@@ -1,6 +1,7 @@
 # Exercise 1 - Titanic
 
-You can download the Titanic dataset from TODO. It is interesting because TODO ... 
+Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, and complete the following exercises. The dataset consists of personal information of all the people on board the Titanic, along with the information whether they survived the ice berg or not. For now we'll stick to preprocessing and general handling of the data.
+
 
 1. Read the data in your favorite language. Hint: with Python use can use `pandas`
 
@@ -34,3 +35,29 @@ You can download the Titanic dataset from TODO. It is interesting because TODO .
 ]
 
 ```
+
+# Exercise 2 - Text data
+
+Next we'll look at some text data. We'll be looking into Amazon reviews, and the steps needed to transform a raw dataset into one more suitable for prediction tasks. 
+
+1. Download the automotive 5-core dataset from [here](http://jmcauley.ucsd.edu/data/amazon/). Extract it to find the data in `json` format. You can also download one of the bigger ones, if you are feeling ambitious.
+
+2. The `reviewText` field contains the unstructured review written by the user. You'll notice that in natural language, for example the words "Copper" and "copper." have the same meaning, but they are two different strings. To apply statistical methods on this data, we need to make sure words with the same meaning are represented by the same string. 
+
+    To do this, we usually normalize the data, by for example removing punctuation and capitalization differences. Another problem is that for example, the words "swimming" and "swim" have the same semantic meaning, but again have different representations. Another common preprocessing step is then to apply [stemming](https://en.wikipedia.org/wiki/Stemming), so that words in inflected form are returned to their base form.
+
+    Finally, another popular approach is to remove so called ["stop words"](https://en.wikipedia.org/wiki/Stop_words), words that are very common and have little to do with the actual content matter. There's plenty of openly available lists of stop words for every (natural) language.
+
+3. Do the following:
+
+    a) Open the json file in your favorite environment, e.g python
+
+    b) Access the `reviewText` field, and downcase the contents
+
+    c) Remove all punctuation, as well as the stop words. 
+    You can find a stopword-list for English e.g [here](http://www.ranks.nl/stopwords)
+
+    d) Apply a stemmer on the paragraphs, so that inflected forms are removed. For example, for Python the popular natural language toolkit [nltk](http://www.nltk.org/howto/stem.html) has a stemmer available.
+
+    e) Produce two new files, `pos.txt` and `neg.txt` such that `pos.txt` contains only reviews with the field `overall` 4 or 5, and `neg.txt` contains only reviews with overall rating 1 or 2. Ignore the reviews with overall review value 3. Each line of the files should contain exactly one preprocessed review.
+    
