@@ -55,7 +55,7 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
     b) Access the `reviewText` field, and downcase the contents
 
     c) Remove all punctuation, as well as the stop words. 
-    You can find a stopword-list for English e.g [here](http://www.ranks.nl/stopwords)
+    You can find a stopword-list for English e.g [here](http://xpo6.com/download-stop-word-list/)
 
     d) Apply a stemmer on the paragraphs, so that inflected forms are removed. For example, for Python the popular natural language toolkit [nltk](http://www.nltk.org/howto/stem.html) has a stemmer available.
 
