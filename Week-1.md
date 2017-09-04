@@ -46,7 +46,7 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
 
     To do this, we usually normalize the data, by for example removing punctuation and capitalization differences. A related issue is that, for example, while again the words "swims" and "swim" are distinct string, they both refer to swimming. [Stemming](https://en.wikipedia.org/wiki/Stemming) refers to the process of mapping words in inflected form to their base form: swims -> swim, etc.
 
-    Finally, another popular approach is to remove so called ["stop words"](https://en.wikipedia.org/wiki/Stop_words), words that are very common and have little to do with the actual content matter. There's plenty of openly available lists of stop words for every (natural) language.
+    Finally, another popular approach is to remove so called [stop-words](https://en.wikipedia.org/wiki/Stop_words), words that are very common and have little to do with the actual content matter. There's plenty of openly available lists of stop-words for almost any (natural) language.
 
 3. Do the following:
 
@@ -54,10 +54,10 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
 
     b) Access the `reviewText` field, and downcase the contents
 
-    c) Remove all punctuation, as well as the stop words. 
-    You can find a stopword-list for English e.g [here](http://xpo6.com/download-stop-word-list/)
+    c) Remove all punctuation, as well as the stop-words. 
+    You can find a stop-word list for English e.g [here](http://xpo6.com/download-stop-word-list/)
 
-    d) Apply a stemmer on the paragraphs, so that inflected forms are removed. For example, for Python the popular natural language toolkit [nltk](http://www.nltk.org/howto/stem.html) has a stemmer available.
+    d) Apply a stemmer on the paragraphs, so that inflected forms are mapped to the base form. For example, for python the popular natural language toolkit [nltk](http://www.nltk.org/howto/stem.html) has an easy-to-use stemmer.
 
-    e) Produce two new files, `pos.txt` and `neg.txt` such that `pos.txt` contains only reviews with the field `overall` 4 or 5, and `neg.txt` contains only reviews with overall rating 1 or 2. Ignore the reviews with overall review value 3. Each line of the files should contain exactly one preprocessed review.
+    e) Filter the data by selecting reviews where the field `overall` is 4 or 5, and store the records in file `pos.txt`. Similarly, select reviews with rating 1 or 2 and store the records in file `neg.txt`. (Ignore the reviews with overall rating 3.) Each line in the two files should contain exactly one preprocessed review.
     
