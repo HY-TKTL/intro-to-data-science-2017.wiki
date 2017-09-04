@@ -44,7 +44,7 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
 
 2. The `reviewText` field contains the unstructured review text written by the user. When dealing with natural language, it is important to notice that while, for example, the words "Copper" and "copper." are represented by two different strings, they have the same meaning. When applying statistical methods on this data, it is useful to ensure that words with the same meaning are represented by the same string. 
 
-    To do this, we usually normalize the data, by for example removing punctuation and capitalization differences. Another problem is that for example, the words "swimming" and "swim" have the same semantic meaning, but again have different representations. Another common preprocessing step is then to apply [stemming](https://en.wikipedia.org/wiki/Stemming), so that words in inflected form are returned to their base form.
+    To do this, we usually normalize the data, by for example removing punctuation and capitalization differences. A related issue is that, for example, while again the words "swims" and "swim" are distinct string, they both refer to swimming. [Stemming](https://en.wikipedia.org/wiki/Stemming) refers to the process of mapping words in inflected form to their base form: swims -> swim, etc.
 
     Finally, another popular approach is to remove so called ["stop words"](https://en.wikipedia.org/wiki/Stop_words), words that are very common and have little to do with the actual content matter. There's plenty of openly available lists of stop words for every (natural) language.
 
