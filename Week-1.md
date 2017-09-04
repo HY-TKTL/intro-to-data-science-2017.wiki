@@ -59,5 +59,5 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
 
     d) Apply a stemmer on the paragraphs, so that inflected forms are mapped to the base form. For example, for python the popular natural language toolkit [nltk](http://www.nltk.org/howto/stem.html) has an easy-to-use stemmer.
 
-    e) Filter the data by selecting reviews where the field `overall` is 4 or 5, and store the records in file `pos.txt`. Similarly, select reviews with rating 1 or 2 and store the records in file `neg.txt`. (Ignore the reviews with overall rating 3.) Each line in the two files should contain exactly one preprocessed review.
+    e) Filter the data by selecting reviews where the field `overall` is 4 or 5, and store the review texts in file `pos.txt`. Similarly, select reviews with rating 1 or 2 and store the reviews in file `neg.txt`. (Ignore the reviews with overall rating 3.) Each line in the two files should contain exactly one preprocessed review text without the rating.
     
