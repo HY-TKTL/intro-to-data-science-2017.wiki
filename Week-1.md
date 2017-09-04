@@ -42,7 +42,7 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
 
 1. Download the automotive 5-core dataset from [here](http://jmcauley.ucsd.edu/data/amazon/). Extract it to find the data in `json` format. You can also download one of the bigger ones, if you are feeling ambitious.
 
-2. The `reviewText` field contains the unstructured review written by the user. You'll notice that in natural language, for example the words "Copper" and "copper." have the same meaning, but they are two different strings. To apply statistical methods on this data, we need to make sure words with the same meaning are represented by the same string. 
+2. The `reviewText` field contains the unstructured review text written by the user. When dealing with natural language, it is important to notice that while, for example, the words "Copper" and "copper." are represented by two different strings, they have the same meaning. When applying statistical methods on this data, it is useful to ensure that words with the same meaning are represented by the same string. 
 
     To do this, we usually normalize the data, by for example removing punctuation and capitalization differences. Another problem is that for example, the words "swimming" and "swim" have the same semantic meaning, but again have different representations. Another common preprocessing step is then to apply [stemming](https://en.wikipedia.org/wiki/Stemming), so that words in inflected form are returned to their base form.
 
