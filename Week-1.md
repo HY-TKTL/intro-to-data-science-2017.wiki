@@ -1,6 +1,6 @@
 # Exercise 1 - Titanic
 
-Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, and complete the following exercises. The dataset consists of personal information of all the people on board the Titanic, along with the information whether they survived the ice berg or not. For now we'll stick to preprocessing and general handling of the data.
+Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, and complete the following exercises. You will need to create a Kaggle account unless you already have one, but it is very straightforward. The dataset consists of personal information of all the people on board the Titanic, along with the information whether they survived the ice berg or not. For now we'll stick to preprocessing and general handling of the data.
 
 
 1. Read the data in your favorite language. Hint: with Python use can use `pandas`
@@ -69,7 +69,7 @@ Having created two collections of positive and negative reviews, respectively, y
 
 This exercise involves an SQL database with historical data on baseball players.
 
-1. Download the sqlite version of [The History of Baseball](https://www.kaggle.com/seanlahman/the-history-of-baseball) dataset from Kaggle. You will need to create an account unless you already have one, but it is very straightforward. Note that you will need to unzip the file before it can be accessed.
+1. Download the sqlite version of [The History of Baseball](https://www.kaggle.com/seanlahman/the-history-of-baseball) dataset from Kaggle. Note that you will need to unzip the file before it can be accessed.
 
 2. You can choose whether to install the [sqlite](https://www.sqlite.org/) database management software and use it to complete this exercise using SQL, or to use an sqlite library in your favorite programming environment. See the examples in the slides from Lecture 2.
 
