@@ -35,6 +35,8 @@ Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, an
 ]
 
 ```
+You can study the records to see if there is an evident pattern in the chances of survival. We will be doing more systematic analysis next week, so your work here will be rewarded.
+
 
 # Exercise 2 - Text data
 
@@ -60,6 +62,8 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
     d) Apply a stemmer on the paragraphs, so that inflected forms are mapped to the base form. For example, for python the popular natural language toolkit [nltk](http://www.nltk.org/howto/stem.html) has an easy-to-use stemmer.
 
     e) Filter the data by selecting reviews where the field `overall` is 4 or 5, and store the review texts in file `pos.txt`. Similarly, select reviews with rating 1 or 2 and store the reviews in file `neg.txt`. (Ignore the reviews with overall rating 3.) Each line in the two files should contain exactly one preprocessed review text without the rating.
+
+Having created two collections of positive and negative reviews, respectively, you may wish to take a quick look to see how the review texts differ between them. Here too, we will be using this data later to experiment with machine learning methods.
     
 # Exercise 3 - SQL data (Baseball)
 
@@ -69,10 +73,10 @@ This exercise involves an SQL database with historical data on baseball players.
 
 2. You can choose whether to install the [sqlite](https://www.sqlite.org/) database management software and use it to complete this exercise using SQL, or to use an sqlite library in your favorite programming environment. See the examples in the slides from Lecture 2.
 
-3. Join together the tables player and hall_of_fame by the key player_id which appears in both. Select the rows where the field inducted takes value 'Y' (i.e., those entries where the player in question was voted to the Hall of Fame). You should get 312 famous players, including [Babe Ruth](https://en.wikipedia.org/wiki/Babe_Ruth) and [Yogi Berra](https://en.wikipedia.org/wiki/Yogi_Berra).
+3. Join together the tables `player` and `hall_of_fame` by the key `player_id` which appears in both. Select the rows where the field inducted takes value 'Y' (i.e., those entries where the player in question was voted to the Hall of Fame). You should get 312 famous players, including [Babe Ruth](https://en.wikipedia.org/wiki/Babe_Ruth) and [Yogi Berra](https://en.wikipedia.org/wiki/Yogi_Berra).
 
-4. Now join in a third table, player_college, again by the key player_id. The player_college table indicates for which college (university) the player has played, if any, in each year. Note that the number of rows in the table player_college per player varies between zero and nine (somebody probably enjoyed studying).
+4. Now join in a third table, `player_college`, again by the key `player_id`. The player_college table indicates for which college (university) the player has played, if any, in each year. Note that the number of rows in the table `player_college` per player varies between zero and nine (somebody probably enjoyed studying as much as you do!).
 
-   Keep the restriction that the player should have been selected to the Hall of Fame (inducted = 'Y'), and group the output by college (college_id). Count how many Hall of Fame players are alumni of each college. There is one college that has as many as three. Which one? (To see the full name of the college, look up the college_id in table college.)
+   Keep the restriction that the player should have been selected to the Hall of Fame (`inducted` = 'Y'), and group the output by college (`college_id`). Count how many Hall of Fame players are alumni of each college. There is one college that has as many as three. Which one? (To see the full name of the college, you can look up the college_id in table `college`.)
 
 Remember that you can process and analyse the data in, e.g., python, so you don't necessarily have do the counting in item (4) by writing SQL code. In other words, unless you happen to be an SQL lover, you may wish to do the table joins in SQL but all the rest in another language.
