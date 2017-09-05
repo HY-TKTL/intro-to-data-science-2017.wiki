@@ -61,3 +61,18 @@ Next we'll look at some text data. We'll be looking into Amazon reviews, and the
 
     e) Filter the data by selecting reviews where the field `overall` is 4 or 5, and store the review texts in file `pos.txt`. Similarly, select reviews with rating 1 or 2 and store the reviews in file `neg.txt`. (Ignore the reviews with overall rating 3.) Each line in the two files should contain exactly one preprocessed review text without the rating.
     
+# Exercise 3 - SQL data (Baseball)
+
+This exercise involves an SQL database with historical data on baseball players.
+
+1. Download the sqlite version of [The History of Baseball](https://www.kaggle.com/seanlahman/the-history-of-baseball) dataset from Kaggle. You will need to create an account unless you already have one, but it is very straightforward. Note that you will need to unzip the file before it can be accessed.
+
+2. You can choose whether to install the [sqlite](https://www.sqlite.org/) database management software and use it to complete this exercise using SQL, or to use an sqlite library in your favorite programming environment. See the examples in the slides from Lecture 2.
+
+3. Join together the tables player and hall_of_fame by the key player_id which appears in both. Select the rows where the field inducted takes value 'Y' (i.e., those entries where the player in question was voted to the Hall of Fame). You should get 312 famous players, including [Babe Ruth](https://en.wikipedia.org/wiki/Babe_Ruth) and [Yogi Berra](https://en.wikipedia.org/wiki/Yogi_Berra).
+
+4. Now join in a third table, player_college, again by the key player_id. The player_college table indicates for which college (university) the player has played, if any, in each year. Note that the number of rows in the table player_college per player varies between zero and nine (somebody probably enjoyed studying).
+
+   Keep the restriction that the player should have been selected to the Hall of Fame (inducted = 'Y'), and group the output by college (college_id). Count how many Hall of Fame players are alumni of each college. There is one college that has as many as three. Which one? (To see the full name of the college, look up the college_id in table college.)
+
+Remember that you can process and analyse the data in, e.g., python, so you don't necessarily have do the counting in item (4) by writing SQL code. In other words, unless you happen to be an SQL lover, you may wish to do the table joins in SQL but all the rest in another language.
