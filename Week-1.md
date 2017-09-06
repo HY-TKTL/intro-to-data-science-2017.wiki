@@ -3,7 +3,7 @@
 Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, and complete the following exercises. You will need to create a Kaggle account unless you already have one, but it is very straightforward. The dataset consists of personal information of all the people on board the Titanic, along with the information whether they survived the ice berg or not. For now we'll stick to preprocessing and general handling of the data.
 
 
-1. Read the data in your favorite language. Hint: with Python use can use `pandas`
+1. Read the data in your favorite language. _Hint:_ with Python use can use `pandas`
 
 2. Have a look at the data. We will build new representations of the dataset that are better suited for a particular purpose. Some of the columns, e.g `Name`, simply identify a person and cannot be useful for prediction tasks - remove them. 
 
