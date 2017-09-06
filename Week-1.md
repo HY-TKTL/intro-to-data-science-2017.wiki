@@ -15,7 +15,7 @@ Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, an
 
     a) For continous values, replace the missing values with the average of the non-missing values of that column. 
     
-    b) For discrete and categorical values, replace the missing values with the median of the column.
+    b) For discrete and categorical values, replace the missing values with the mode of the column.
 
     This is known as [imputation](https://en.wikipedia.org/wiki/Imputation_(statistics)).
 
