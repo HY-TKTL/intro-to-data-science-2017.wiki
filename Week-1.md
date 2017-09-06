@@ -5,9 +5,9 @@ Download the [Titanic dataset](https://www.kaggle.com/c/titanic) from Kaggle, an
 
 1. Read the data in your favorite language. Hint: with Python use can use `pandas`
 
-2. Have a look at the data. We will build new representations of the dataset that are better suited for a particular purpose. Some of the columns, e.g "name", simply identify a person and cannot be useful for prediction tasks - remove them. 
+2. Have a look at the data. We will build new representations of the dataset that are better suited for a particular purpose. Some of the columns, e.g `Name`, simply identify a person and cannot be useful for prediction tasks - remove them. 
 
-3. The column "Cabin" contains a letter and a number. A clever data scientist might conclude that the letter stands for a deck on the ship (which is indeed true) and that having just the deck information might improve the results of a classifier predicting an output variable. Add a new column to the dataset, which is simply the deck letter. 
+3. The column `Cabin` contains a letter and a number. A clever data scientist might conclude that the letter stands for a deck on the ship (which is indeed true) and that having just the deck information might improve the results of a classifier predicting an output variable. Add a new column to the dataset, which is simply the deck letter. 
 
 4. You'll notice that some of the columns, such as the previously added deck number are [categorical](https://en.wikipedia.org/wiki/Categorical_variable). Their representation as a string is not efficient for further computation. Transform them into numeric values so that a unique integer id corresponds to each distinct category. Hint. `pandas` can do this for you.
 
@@ -79,4 +79,6 @@ This exercise involves an SQL database with historical data on baseball players.
 
    Keep the restriction that the player should have been selected to the Hall of Fame (`inducted` = 'Y'), and group the output by college (`college_id`). Count how many Hall of Fame players are alumni of each college. There is one college that has as many as three. Which one? (To see the full name of the college, you can look up the college_id in table `college`.)
 
-Remember that you can process and analyse the data in, e.g., python, so you don't necessarily have do the counting in item (4) by writing SQL code. In other words, unless you happen to be an SQL lover, you may wish to do the table joins in SQL but all the rest in another language.
+_Hint:_ Remember that you can process and analyse the data in, e.g., python, so you don't necessarily have do the counting in item (4) by writing SQL code. In other words, unless you happen to be an SQL lover, you may wish to do the table joins in SQL but all the rest in another language.
+
+_Hint:_ If you decide to do the counting in item (4) in SQL, the `DISTINCT` clause may be useful.
