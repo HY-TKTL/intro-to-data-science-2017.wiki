@@ -13,9 +13,9 @@ In this exercise, we'll continue to study the Titanic data set which was used in
   groups? Can you find actual passengers that are very similar to the representative of their own group (survivor/non-
   survivor)? Can you find passengers that are very similar to the representative of the _other_ group?
 
-  Note that this task may be hard to complete since it would require that you sift through lots of data. And this is
-  quite a small data set! Find ways to explore the data which facilitate this kind of investigation. You are free to
-  choose your methods: non-graphical/graphical, static/interactive -- anything goes.
+   Note that this task may be hard to complete since it would require that you sift through lots of data. And this is
+   quite a small data set! Find ways to explore the data which facilitate this kind of investigation. You are free to
+   choose your methods: non-graphical/graphical, static/interactive -- anything goes.
 
 4. To give a more complete picture of the two groups, provide graphical displays of the distribution of the variables in 
   each group whenever appropriate (not, e.g., on the ticket number).
