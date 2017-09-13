@@ -24,7 +24,7 @@ In this exercise, we'll continue to study the Titanic data set which was used in
 
 5. One step further is the analysis of pairwise and multivariate relationships between the variables in the two groups. Try 
   to visualize two variables at a time using, e.g., scatter plots and use a different color to display the survival status. 
-  Hint: to better show many data points with the same value for a given variable, you can use either transparency of 
+  Hint: to better show many data points with the same value for a given variable, you can use either transparency or 
   'jitter'.
 
 6. Try to come up with visualizations that best brings forth the differences between the two groups of passengers.
