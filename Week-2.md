@@ -1,3 +1,5 @@
+This week we'll be doing exploratory data analysis, visualizing data, and doing a bit of GIS, among other things.
+
 # Exercise 1
 
 In this exercise, we'll continue to study the Titanic data set which was used in Exercise 1.1. Now that we have preprocessed it a bit, it's time to do some exploratory data analysis.
@@ -33,9 +35,7 @@ In this exercise, we'll continue to study the Titanic data set which was used in
 
 # Exercise 2 
 
-This week we'll be looking at visualizing data, among other things.
-
-This exercise is related to the second exericse last week. Find your self-made `pos.txt` and `neg.txt`, or if you didn't complete the exercise, you can find the model solutions here after Thursday.
+This exercise is related to the second exercise last week. Find your self-made `pos.txt` and `neg.txt`, or if you didn't complete the exercise, you can find the model solutions here after Thursday.
 
 1. Find the most common words in each file. What are they? Are some of them clearly general terms relating to the nature of the data, and not just the emotion?
 
