@@ -1,4 +1,4 @@
-Exercise 1
+# Exercise 1
 
 In this exercise, we'll continue to study the Titanic data set which was used in Exercise 1.1. Now that we have preprocessed it a bit, it's time to do some exploratory data analysis.
 
@@ -26,3 +26,26 @@ In this exercise, we'll continue to study the Titanic data set which was used in
 7. Finally, recall the preprocessing that was carried out in last week's exercises. Can you say something about the effect 
   of the choices that were made, in particular, to use the mode or the mean to impute missing values, instead of, for 
   example, ignoring passengers with missing data?
+
+# Exercise 2
+
+Coming soon... thanks for your patience.
+
+
+# Exercise 3
+
+There's a thriving community of chart enthusiasts who keep looking for statistical graphics that they find inappropriate, and which they call "junk charts", and who often also propose fixes to improve them.
+
+1. Find at least three statistical visualizations that you think aren't very good, and identify their problems. Copying 
+  examples from various junk chart websites isn't accepted -- you should find your own junk charts. They should also have 
+  different problems, so don't look for three column or bar charts whose axes don't begin at zero. Try to find as 
+  interesting and diverse examples as you can.
+
+2. Try to produce improved versions of the charts you selected. The data is of course often not available, but perhaps you 
+  can try to extract it, at least approximately, from the chart. Or perhaps you can simulate data that looks similar enough 
+  to make the point.
+
+
+# Exercise 4
+
+Coming soon...
