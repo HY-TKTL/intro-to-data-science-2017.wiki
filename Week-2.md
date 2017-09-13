@@ -11,7 +11,11 @@ In this exercise, we'll continue to study the Titanic data set which was used in
 
 3. Now study the distributions of the variables in the two groups. How well do the average cases represent the respective 
   groups? Can you find actual passengers that are very similar to the representative of their own group (survivor/non-
-  survivor)? Can you find passengers that are very similar to the representative of the other group?
+  survivor)? Can you find passengers that are very similar to the representative of the _other_ group?
+
+  Note that this task may be hard to complete since it would require that you sift through lots of data. And this is
+  quite a small data set! Find ways to explore the data which facilitate this kind of investigation. You are free to
+  choose your methods: non-graphical/graphical, static/interactive -- anything goes.
 
 4. To give a more complete picture of the two groups, provide graphical displays of the distribution of the variables in 
   each group whenever appropriate (not, e.g., on the ticket number).
@@ -37,8 +41,10 @@ Coming soon... thanks for your patience.
 There's a thriving community of chart enthusiasts who keep looking for statistical graphics that they find inappropriate, and which they call "junk charts", and who often also propose fixes to improve them.
 
 1. Find at least three statistical visualizations that you think aren't very good, and identify their problems. Copying 
-  examples from various junk chart websites isn't accepted -- you should find your own junk charts. They should also have 
-  different problems, so don't look for three column or bar charts whose axes don't begin at zero. Try to find as 
+  examples from various junk chart websites isn't accepted -- you should find your own junk charts. You should be able
+  to find good (or rather, bad) examples quite easily since a large fraction of charts have at least some issues. The 
+  examples you choose should also have 
+  _different_ problems, so don't look for three column or bar charts whose axes don't begin at zero. Try to find as 
   interesting and diverse examples as you can.
 
 2. Try to produce improved versions of the charts you selected. The data is of course often not available, but perhaps you 
