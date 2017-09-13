@@ -78,7 +78,7 @@ systems.
 
 3. On top of the countries that you just plotted, plot another layer of information, namely the capital cities of each
    country from the `cities` data-set. However, depending on how clever your programming environment is, the cities
-   will probably all appear to be in the Gulf of Guinea, near the coordinates 0&deg;, 0&deg;.
+   will probably all appear to be in the Gulf of Guinea, near the coordinates (0&deg;, 0&deg;).
 
 4. Perform a map projection to bring the two data-sets into a shared coordinate system. (You can choose which one.)
    Now plot the two layers together to make sure the capital cities are where they are supposed to be.
