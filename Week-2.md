@@ -68,7 +68,7 @@ To get at least a bit familiar with [GIS](https://en.wikipedia.org/wiki/Geograph
 concept of map projections, we'll do a simple task of plotting two data sets that are given in different coordinate
 systems.
 
-1. Download the [world_m.zip](](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/world_m.zip) and [cities.zip](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/cities.zip) files that each include a set of GIS files. Most notably, the
+1. Download the [world_m.zip](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/world_m.zip) and [cities.zip](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/cities.zip) files that each include a set of GIS files. Most notably, the
    `shp` files are [Shapefile](https://en.wikipedia.org/wiki/Shapefile)-files with coordinates (don't look, it's binary!). 
    The `prj` files contain information (in plain text, so okay to look) about the coordinate systems. Open the files
    using your favorite programming environment and packages. We warmly recommend [Geopandas](http://geopandas.org/) for
