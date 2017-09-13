@@ -31,9 +31,19 @@ In this exercise, we'll continue to study the Titanic data set which was used in
   of the choices that were made, in particular, to use the mode or the mean to impute missing values, instead of, for 
   example, ignoring passengers with missing data?
 
-# Exercise 2
+# Exercise 2 
 
-Coming soon... thanks for your patience.
+This week we'll be looking at visualizing data, among other things.
+
+This exercise is related to the second exericse last week. Find your self-made `pos.txt` and `neg.txt`, or if you didn't complete the exercise, you can find the model solutions here after Thursday.
+
+1. Find the most common words in each file. What are they? Are some of them clearly general terms relating to the nature of the data, and not just the emotion?
+
+2. Compute a [TF/IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) vector for each of the text files, and make them into a `2 x unique words` matrix.
+
+3. List the words with the highest TF/IDF score in each class, and plot the unique words of each class and their corresponding scores. Note that there will be a lot of words, so find a way to make it clean! If you can't plot them all, plot as much as you can. How do the results differ from those in part 1?
+
+4. Try to make your implementation as efficient as possible. How big of a dataset can you run your programs on? Try out the different sized sets of [Amazon reviews](http://jmcauley.ucsd.edu/data/amazon/). Can build the same plots for the almost 9M book reviews?
 
 
 # Exercise 3
