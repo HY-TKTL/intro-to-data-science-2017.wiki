@@ -64,4 +64,27 @@ There's a thriving community of chart enthusiasts who keep looking for statistic
 
 # Exercise 4
 
-Coming soon...
+To get at least a bit familiar with [GIS](https://en.wikipedia.org/wiki/Geographic_information_system) data and the
+concept of map projections, we'll do a simple task of plotting two data sets that are given in different coordinate
+systems.
+
+1. Download the `world_m` and `cities` data-sets that are each composed of a set of GIS files. Most notably, the
+   `shp` files are [Shapefile](https://en.wikipedia.org/wiki/Shapefile)-files with coordinates (don't look, it's binary!). 
+   The `prj` files contain information (in plain text, so okay to look) about the coordinate systems. Open the files
+   using your favorite programming environment and packages. We warmly recommend [Geopandas](http://geopandas.org/) for
+   pythonistas.
+
+2. The `world_m` file contains borders of almost all countries in the world. Plot the world.
+
+3. On top of the countries that you just plotted, plot another layer of information, namely the capital cities of each
+   country from the `cities` data-set. However, depending on how clever your programming environment is, the cities
+   will probably all appear to be in the Gulf of Guinea, near the coordinates 0&deg;, 0&deg;.
+
+4. Perform a map projection to bring the two data-sets into a shared coordinate system. (You can choose which one.)
+   Now plot the two layers together to make sure the capital cities are where they are supposed to be.
+
+
+
+ 
+  
+
