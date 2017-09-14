@@ -84,3 +84,75 @@ with open("pos.txt", 'w') as f:
 with open("neg.txt", 'w') as f:
     f.write("\n".join(neg))
 ```
+
+# Exercise 3 - SQL (Baseball)
+
+```
+# exercise 1.3.3: Join together the tables player and hall_of_fame by
+#  the key player_id which appears in both. Select the rows where the
+#  field inducted takes value 'Y' (i.e., those entries where the
+#  player in question was voted to the Hall of Fame). You should get
+#  312 famous players, including Babe Ruth and Yogi Berra.
+
+select name_first, name_last, yearid
+from player
+inner join hall_of_fame
+on player.player_id = hall_of_fame.player_id
+where hall_of_fame.inducted = 'Y'
+;
+
+# outputs 312 player names, starting with 
+# Ty|Cobb|1936
+# Babe|Ruth|1936
+# Honus|Wagner|1936
+
+
+# Exercise 1.3.4: Now join in a third table, player_college, again by
+#  the key player_id. The layer_college table indicates for which
+#  college (university) the player has played, if any, in each
+#  year. Note that the number of rows in the table player_college per
+#  player varies between zero and nine (somebody probably enjoyed
+#  studying as much as y ou do!).  
+#
+#  Keep the restriction that the player should have been selected to
+#  the Hall of Fame (inducted = 'Y'), and group the output by college
+#  (college_id). Count how many Hall of Fame players are alumni of
+#  each college. There is one college that has as many as three. Which
+#  one? (To see the full name of the college, you can look up the
+#  college_id in table college.)
+
+select player.player_id, name_first, name_last, college_id
+from player
+inner join hall_of_fame
+on player.player_id = hall_of_fame.player_id
+inner join player_college
+on player.player_id = player_college.player_id
+where hall_of_fame.inducted = 'Y'
+group by player.player_id, college_id
+order by college_id
+;
+
+# outputs 66 player-college pairs, ordered by college, starting with
+# seweljo01|Joe|Sewell|alabama
+# jacksre01|Reggie|Jackson|arizonast
+# thomafr04|Frank|Thomas|auburn
+# lyonste01|Ted|Lyons|baylor
+
+select college_id, count(distinct player.player_id) c
+from player
+inner join hall_of_fame
+on player.player_id = hall_of_fame.player_id
+inner join player_college
+on player.player_id = player_college.player_id
+where hall_of_fame.inducted = 'Y'
+group by college_id
+order by c desc
+;
+
+# outputs 57 lines with college_id, no. of HoF players (having at least 1 of them)
+# starting with
+# usc|3
+# cincy|2
+# columbia|2
+# flmdnjc|2
+```
