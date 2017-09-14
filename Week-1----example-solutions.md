@@ -1,5 +1,6 @@
 # Exercise 1 Titanic
 
+```
     import json
     import numpy as np
     import pandas as pd
@@ -33,4 +34,4 @@ for val in ["Age", "Fare", "Pclass", "SibSp"]:
 
 with open("out.json", 'w') as f:
     f.write(data.to_json(orient="records"));
-`
+```
