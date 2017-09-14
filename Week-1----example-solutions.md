@@ -87,6 +87,8 @@ with open("neg.txt", 'w') as f:
 
 # Exercise 3 - SQL (Baseball)
 
+The solution uses SQL only.
+
 ```
 # exercise 1.3.3: Join together the tables player and hall_of_fame by
 #  the key player_id which appears in both. Select the rows where the
@@ -156,3 +158,5 @@ order by c desc
 # columbia|2
 # flmdnjc|2
 ```
+
+So the answer to the question which college has most HoF alumni is University of Southern California (USC).
