@@ -1,4 +1,4 @@
-# Exercise 1
+# Exercise 1 - Titanic v2.0
 
 In this exercise, we'll continue to study the Titanic data set which was used in Exercise 1.1. Now that we have preprocessed it a bit, it's time to do some exploratory data analysis.
 
@@ -31,7 +31,7 @@ In this exercise, we'll continue to study the Titanic data set which was used in
   of the choices that were made, in particular, to use the mode or the mean to impute missing values, instead of, for 
   example, ignoring passengers with missing data?
 
-# Exercise 2 
+# Exercise 2 - Text data v2.0
 
 This exercise is related to the second exercise last week. Find your self-made `pos.txt` and `neg.txt`, or if you didn't complete the exercise, you can find the model solutions here after Thursday.
 
@@ -44,7 +44,7 @@ This exercise is related to the second exercise last week. Find your self-made `
 4. Try to make your implementation as efficient as possible. How big of a dataset can you run your programs on? Try out the different sized sets of [Amazon reviews](http://jmcauley.ucsd.edu/data/amazon/). Can build the same plots for the almost 9M book reviews?
 
 
-# Exercise 3
+# Exercise 3 - Junk Charts
 
 There's a thriving community of chart enthusiasts who keep looking for statistical graphics that they find inappropriate, and which they call "junk charts", and who often also propose fixes to improve them.
 
@@ -60,7 +60,7 @@ There's a thriving community of chart enthusiasts who keep looking for statistic
   to make the point.
 
 
-# Exercise 4
+# Exercise 4 - GIS
 
 To get at least a bit familiar with [GIS](https://en.wikipedia.org/wiki/Geographic_information_system) data and the
 concept of map projections, we'll do a simple task of plotting two data sets that are given in different coordinate
