@@ -1,5 +1,3 @@
-This week we'll be doing exploratory data analysis, visualizing data, and doing a bit of GIS, among other things.
-
 # Exercise 1
 
 In this exercise, we'll continue to study the Titanic data set which was used in Exercise 1.1. Now that we have preprocessed it a bit, it's time to do some exploratory data analysis.
