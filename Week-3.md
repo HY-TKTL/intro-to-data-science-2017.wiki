@@ -67,5 +67,19 @@ Hadoop and Other Systems_. O'Reilly Media, Inc., 2012.
 * Lam C. _Hadoop in Action_. Manning Publications Co., 2010.
 * Bakhshi R. [How to Plan and Configure Yarn and MapReduce 2 in HDP 2.0](https://hortonworks.com/blog/how-to-plan-and-configure-yarn-in-hdp-2-0/), HortonWorks.com
 
+# Exercise 2
+
+We'll be looking into machine learning by checking out the [HASYv2 dataset](https://zenodo.org/record/259444#.Wb7efZ8xDhZ) that contains hand written mathematical symbols as images. The whole dataset is quite big, so we'll restrict ourselves to doing 10-class classification on some of the symbols. Download the data and complete the following tasks.
+
+1. Extract the data and find inside a file called `hasy-data-labels.csv`. This file contains the labels for each of the images in the `hasy_data` folder. Read the labels in and only keep the rows where the `symbol_id` is within the inclusive range `[70, 80]`. Read the corresponding images as black-and-white images and flatten them so that each image is a single vector of shape `32x32 == 1024`. Your dataset should now consist of your input data of shape `(1020, 1024)` and your labels of shape `(1020, )`. That is, a matrix of shape `1020 x 1024` and a vector of size `1020`.
+
+2. Shuffle the data, and then split it into training and test sets, using the first 80% of the data for training and the rest for evaluation. 
+
+3. Fit a logistic regression classifier on your data. Note that since logistic regression is a binary classifier, you will have to, for example, use a so-called "one-vs-all" strategy where the prediction task is formulated as "is the input class X or one of the others?" and the classifier selects the class with the highest probability. Most library implementations will do this for you - feel free to use one. 
+
+4. To get an idea of how good the model did, let's create our own classifier that simply guesses the most common class in the *training set*. Then, evaluate your logistic regression model on the test data, and compare it to the majority class classifier. The logistic regression model should have significantly better accuracy - our naive model is merely making a guess.
+
+5. Plot some of the images that the classifier classified wrongly. Can you think of why this happens? Would you have gotten it right? Hint. [scipy has a function for this](https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.misc.imshow.html)
+
 
 More exercises will be added here a bit later...
