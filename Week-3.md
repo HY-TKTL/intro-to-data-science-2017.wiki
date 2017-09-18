@@ -1,5 +1,7 @@
 # Exercise 1 - MapReduce
 
+_Thanks to Prof Jiaheng Lu for providing this assignment!_
+
 General instruction: In this exercise, you are supposed to use Hadoop to perform two table join with a
 large data set. We provide you the data sets. You may use the Ukko cluster (or other available computing
 machines) to run the programs. Please read the [instructions on Hadoop programming and WordCount
