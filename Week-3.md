@@ -82,4 +82,16 @@ We'll be looking into machine learning by checking out the [HASYv2 dataset](http
 5. Plot some of the images that the classifier classified wrongly. Can you think of why this happens? Would you have gotten it right? Hint. [scipy has a function for this](https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.misc.imshow.html)
 
 
-More exercises will be added here a bit later...
+# Exercise 3
+
+**Note that you are meant to use Python in this exercise. However, if you can find a suitable AutoML implementation for your favorite language (e.g [here](http://h2o-release.s3.amazonaws.com/h2o/master/3888/docs-website/h2o-docs/automl.html) seems to be one for R) then you are free to use that language as well**
+
+1. This time train a _random forest classifier_ on the data. A random forest is a collection of _decision trees_, which makes it an _ensemble_ of classifiers. Each tree uses a random subset of the features to make it's prediction. Without tuning any parameters, how is the accuracy?
+
+2. The amount of trees to use as a part of the random forest is an example of a _hyperparameter_, because it is a parameter that is set prior to the learning process. In contrast, a _parameter_ is a value in the model that is learned from the data. Train 20 classifiers, with varying amounts of decision trees starting from 10 up until 200, and plot the test accuracy as a function of the amount of classifiers. Does the accuracy keep increasing? Is more better?
+
+3. If we had picked the amount of decision trees by taking the value with the best test accuracy from the last plot, we would have _overfit_ our hyperparameters to the test data. Can you see why it is a mistake to tune hyperparameters of your model by using the test data? 
+
+4. Reshuffle and resplit the data so that it is divided in 3 parts: training (80%), validation (10%) and test (10%). Repeatedly train a model of your choosing (e.g random forest) on the training data, and evaluate it's performance on the validation set, while tuning the hyperparameters so that the accuracy on the validation set increases. Then, finally evaluate the performance of your model on the test data. What can you say in terms of the generalization of your model?
+
+5. This process of picking a suitable model, evaluating it's performance and tuning the hyperparameters is very time consuming. A new idea in machine learning is the concept of automating this by using an optimization algortihm to find the best model in the space of models and their hyperparameters. Have a look at [TPOT](https://github.com/rhiever/tpot), an automated ML solution that finds a good model and a good set of hyperparameters automatically. Try it on this data, it should outperform simple models like the ones we tried easily. Note that running the algorithm might take a while, depending on the strength of your computer. TPOT uses _cross-validation_ internally, so we don't need our own validation set.
