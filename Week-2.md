@@ -39,9 +39,11 @@ This exercise is related to the second exercise last week. Find your self-made `
 
 2. Compute a [TF/IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) vector for each of the text files, and make them into a `2 x m` matrix, where `m` is the number of unique words in the data.
 
-3. List the words with the highest TF/IDF score in each class, and plot the unique words of each class and their corresponding scores. Note that there will be a lot of words, so find a way to make it clean! If you can't plot them all, plot as much as you can. How do the results differ from those in part 1?
+3. List the words with the highest TF/IDF score in each class, and compare them to the most common words. What do you notice?
 
-4. Try to make your implementation as efficient as possible. How big of a dataset can you run your programs on? Try out the different sized sets of [Amazon reviews](http://jmcauley.ucsd.edu/data/amazon/). Can build the same plots for the almost 9M book reviews?
+4. Plot the words in each class and their corresponding TF/IDF scores. Note that there will be a lot of words, so you'll have to think carefully to make your chart clear! If you can't plot them all, plot as much as you can. 
+
+5. Try to make your implementation as efficient as possible. How big of a dataset can you run your programs on? Try out the different sized sets of [Amazon reviews](http://jmcauley.ucsd.edu/data/amazon/). Can build the same plots for the almost 9M book reviews?
 
 
 # Exercise 3 - Junk Charts
