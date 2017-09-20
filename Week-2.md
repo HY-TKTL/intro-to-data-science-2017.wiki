@@ -37,7 +37,7 @@ This exercise is related to the second exercise last week. Find your self-made `
 
 1. Find the most common words in each file. What are they? Are some of them clearly general terms relating to the nature of the data, and not just the emotion?
 
-2. Compute a [TF/IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) vector for each of the text files, and make them into a `2 x unique words` matrix.
+2. Compute a [TF/IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) vector for each of the text files, and make them into a `2 x m` matrix, where `m` is the number of unique words in the data.
 
 3. List the words with the highest TF/IDF score in each class, and plot the unique words of each class and their corresponding scores. Note that there will be a lot of words, so find a way to make it clean! If you can't plot them all, plot as much as you can. How do the results differ from those in part 1?
 
