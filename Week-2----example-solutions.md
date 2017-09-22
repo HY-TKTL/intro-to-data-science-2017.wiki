@@ -25,3 +25,6 @@ cities_mercator.plot(ax=base, marker='o', color='orange', markersize=5);
 ```
 
 ![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/pasted_image_at_2017_09_18_03_02_pm.png)
+
+The red dot shows all the cities in the Gulf of Guinea whereas the orange dots are
+the correct locations.
