@@ -115,6 +115,12 @@ plt.show()
 
 ![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/scatter_plot%20-%20fare-by-age.png)
 
+Noticed anything strange? [7]
+The process we followed last week to 'clean up' the data, by imputing all missing values with the mean/mode of each column, has a very obvious effect on our data.
+
+What if we take away all the rows that contain N/A values?
+That would probably make our visualizations less extreme. But how impartial would then again our data be? Especially in a small data set like this, is it worth the loss of useful information (from the rest of the columns), just to get rid of (maybe even) one missing value of that row?
+
 # Exercise 4 - GIS
 
 The task is very simple using Geopandas.
