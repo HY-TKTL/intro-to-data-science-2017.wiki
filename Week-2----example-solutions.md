@@ -1,3 +1,120 @@
+# Exercise 1 - Titanic [part 2]
+
+```
+import pandas as pd
+
+#read in last week's output!
+df = pd.read_csv('cleaner_data.csv')
+
+#1 - find means & modes!
+m_surv = df['Survived'].mode()[0]
+m_pcla = df['Pclass'].mode()[0]
+m_sex = df['Sex'].mode()[0]
+m_age = df['Age'].mean()
+m_sib = df['SibSp'].mean()
+m_parc = df['Parch'].mean()
+m_fare = df['Fare'].mean()
+m_emba = df['Embarked'].mode()[0]
+m_deck = df['Deck'].mode()[0]
+
+
+#2
+
+#prototype average passenger:
+average_joe = [892, m_surv, m_pcla, m_sex, m_age, m_sib, m_parc, m_fare, m_emba, m_deck]
+
+#prototype average survivor Jane (female) & average non-survivor Joe (male):
+survivors = df[df['Survived'] == 1]
+nonsurv = df[df['Survived'] == 0]
+
+survfemset = survivors[survivors['Sex'] == 0]	#female survivors set
+nonsurvmaleset = nonsurv[nonsurv['Sex'] == 1]	#male non-survivors set
+
+survivor_jane = [893, 1, survfemset['Pclass'].mode()[0], 0,
+survfemset['Age'].mean(), survfemset['SibSp'].mean(),
+survfemset['Parch'].mean(), survfemset['Fare'].mean(),
+survfemset['Embarked'].mode()[0], survfemset['Deck'].mode()[0]]
+
+nonsurvivor_joe = [894, 0, nonsurvmaleset['Pclass'].mode()[0], 1,
+nonsurvmaleset['Age'].mean(), nonsurvmaleset['SibSp'].mean(),
+nonsurvmaleset['Parch'].mean(), nonsurvmaleset['Fare'].mean(),
+nonsurvmaleset['Embarked'].mode()[0], nonsurvmaleset['Deck'].mode()[0]]
+```
+Some example plots follow using matplotlib:
+
+To run the following snippets, other than the needed libraries, import the filename of the above program as data, e.g. if you save it as header.py 
+```
+import header as data
+```
+
+Stacked bar for passenger count by deck:
+```
+fig = plt.figure()
+ax = fig.add_subplot(111)
+ax.set_xlabel('Deck')
+ax.set_ylabel('Passenger Count')
+
+yellow_patch = mpatches.Patch(color='y', label='Survived')
+blue_patch = mpatches.Patch(color='b', label='Not Survived')
+plt.legend(handles=[yellow_patch, blue_patch])
+
+tb = pd.pivot_table(data=data.df, values='PassengerId', index='Deck', columns='Survived', aggfunc='count')
+bar1=tb[0]
+bar2=tb[1]
+
+x = np.arange(len(bar1))
+firstb = plt.bar(x, bar1, 0.5, color='b')
+secondb = plt.bar(x, bar2, 0.5, color='y', bottom=bar1)
+
+plt.xticks(x, (["%d" % i for i in range(len(data.df['Deck']))]))
+plt.show()
+```
+
+![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/stacked_bars%20-%20count-by-deck.png)
+
+By replacing 'Deck' with any other variable of the data set, you will get a few interesting results!
+Like:
+
+![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/stacked_bars%20-%20count-by-sex.png)
+
+![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/stacked_bars%20-%20count-by-pclass.png)
+
+![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/stacked_bars%20-%20count-by-parch.png)
+
+![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/stacked_bars%20-%20count-by-sibsp.png)
+
+Scatter plot for age over fare (showing survivors/non-survivors) & comparison with the prototypes (average Joe, survivor Jane, non-survivor Joe):
+```
+fig = plt.figure()
+ax = fig.add_subplot(111)
+ax.set_xlabel('Age')
+ax.set_ylabel('Fare')
+
+greenp = mpatches.Patch(color='g', label='Survived')
+redp = mpatches.Patch(color='r', label='Not Survived')
+plt.legend(handles=[greenp, redp])
+
+plt.axvspan(76, 76, facecolor='g', alpha=1)
+plt.annotate('Average Joe',xy=(data.average_joe[4],data.average_joe[7]),xytext=(105,70),
+xycoords='data',textcoords='offset points',arrowprops=dict(arrowstyle="-"))
+
+plt.annotate('Survivor Jane',xy=(data.survivor_jane[4],data.survivor_jane[7]),xytext=(105, 90),
+xycoords='data',textcoords='offset points',arrowprops=dict(arrowstyle="-"))
+
+plt.annotate('Non-Survivor Joe',xy=(data.nonsurvivor_joe[4],data.nonsurvivor_joe[7]),xytext=(100,50),
+xycoords='data',textcoords='offset points',arrowprops=dict(arrowstyle="-"))
+
+plt.scatter(data.survivors['Age'], data.survivors['Fare'], s=10, marker='o', c='g', lw=0, alpha=0.7)
+plt.scatter(data.nonsurv['Age'], data.nonsurv['Fare'], s=10, marker='o', c='r', lw=0, alpha=0.7)
+plt.scatter(data.average_joe[4], data.average_joe[7], s=60, marker='o', c='k', lw=0)
+plt.scatter(data.survivor_jane[4], data.survivor_jane[7], s=60, marker='o', c='m', lw=0)
+plt.scatter(data.nonsurvivor_joe[4], data.nonsurvivor_joe[7], s=60, marker='o', c='b',  lw=0)
+
+plt.show()
+```
+
+![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/scatter_plot%20-%20fare-by-age.png)
+
 # Exercise 4 - GIS
 
 The task is very simple using Geopandas.
