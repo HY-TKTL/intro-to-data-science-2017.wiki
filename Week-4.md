@@ -1,4 +1,4 @@
-# Exercise 1 - Hadoop
+# Exercise 1 - MapReduce
 
 See [last week's exercise 1](https://github.com/HY-TKTL/intro-to-data-science-2017/wiki/Week-3) (which was left for this week because of problems with the cluster.)
 
