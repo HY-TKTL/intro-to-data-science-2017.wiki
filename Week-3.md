@@ -3,6 +3,8 @@
 > NOTE: THIS EXERCISE HAS BEEN POSTPONED UNTIL NEXT WEEK (WEEK 4) DUE TO PROBLEMS WITH THE UKKO CLUSTER.
 > APOLOGIES FOR THE INCONVENIENCE.
 
+> NOTE ADDED 26 SEPT 2017: UKKO NODES 3-16 SHOULD BE ACCESSIBLE NOW.
+
 _Thanks to Prof Jiaheng Lu for providing this assignment!_
 
 General instruction: In this exercise, you are supposed to use Hadoop to perform two table join with a
