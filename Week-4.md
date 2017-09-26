@@ -1,4 +1,8 @@
-# Exercise 1
+# Exercise 1 - Hadoop
+
+See last week's exercise 1 (which was left for this week because of problems with the cluster.)
+
+# Exercise 2 - Deep learning
 
 This week we'll be looking at a bit of deep learning. To get you started off nicely, this exercise is given as a Jupyter Notebook, along with a `requirements.txt` file which you can download [here](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/week4.zip). 
 
@@ -39,3 +43,5 @@ python -m ipykernel install --user --name venv
 6. You should see `Exercise 1.ipynb` in the file selection. Click on it, and make sure that your kernel is set as `venv` by selecting "Kernel" -> "Change kernel" -> "venv" from the top navigation bar.
 
 7. Next, just follow the instructions in the notebook. Whenever you want to return to the exercise, you need to activate the virtual env by running `source venv/bin/activate`.
+
+# Exercise 3 - Privacy and Data Protection
