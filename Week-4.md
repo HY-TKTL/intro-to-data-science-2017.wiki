@@ -1,6 +1,6 @@
 # Exercise 1 - Hadoop
 
-See last week's exercise 1 (which was left for this week because of problems with the cluster.)
+See [last week's exercise 1](https://github.com/HY-TKTL/intro-to-data-science-2017/wiki/Week-3) (which was left for this week because of problems with the cluster.)
 
 # Exercise 2 - Deep learning
 
@@ -45,3 +45,5 @@ python -m ipykernel install --user --name venv
 7. Next, just follow the instructions in the notebook. Whenever you want to return to the exercise, you need to activate the virtual env by running `source venv/bin/activate`.
 
 # Exercise 3 - Privacy and Data Protection
+
+This exercise will be added soon... stay tuned.
