@@ -50,7 +50,7 @@ First, look up the ([European Data Protection Regulation](http://eur-lex.europa.
 
 1. Valid Consent? 
 
-   Find a service you use to which you have given CONSENT for the processing of your personal data (Art 6 (1) a) GDPR).
+   Find a service you use to which you have given *consent* for the processing of your personal data (Art 6 (1) a) GDPR).
    Have a look at the privacy notices, policies, or settings of this service. 
 
    - Are the basic legal conditions for this consent in your opinion in line with the new requirements and conditions set by the GDPR?
