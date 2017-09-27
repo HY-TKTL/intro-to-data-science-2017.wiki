@@ -46,4 +46,32 @@ python -m ipykernel install --user --name venv
 
 # Exercise 3 - Privacy and Data Protection
 
-This exercise will be added soon... stay tuned.
+First, look up the ([European Data Protection Regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679&from=en) ("GDPR"). Note that Articles 1-99 start on p. 32 of the document. We will refer to the articles and their parts by, e.g., "Art 6 (1) a) GDPR" which means Article 6 ("Lawfulness of processing"), first paragraph, item a in the GDPR.
+
+1. Valid Consent? 
+
+   Find a service you use to which you have given CONSENT for the processing of your personal data (Art 6 (1) a) GDPR).
+   Have a look at the privacy notices, policies, or settings of this service. 
+
+   - Are the basic legal conditions for this consent in your opinion in line with the new requirements and conditions set by the GDPR?
+
+   - You should provide an answer with justification based on the GDPR, where you refer to specific articles and paragraphs. 
+
+2. Your Right to Access your Personal Data 
+
+    You have the right to know if personal data about you is processed by a controller. You also have the right to get access to, for example, the processing purposes, the data categories, data transfers, and duration of storage. 
+
+    - Find the relevant parts in GDPR and study your rights as a "data subject".
+
+    - File a right to access -request with a data processing service of your choosing. Describe the mechanism that is put in place by the service to enable you to exercise this right (if any).
+
+    - Whether you get a response or not, think about how well your rights as a data subject are respected in practice. Your answer should again refer to specific articles and paragraphs of the GDPR.
+
+3. Anonymisation & Pseudonymisation 
+
+    - What is the difference between anonymisation and pseudonymisation of personal data?
+
+    - Take a look at the article [Robust De-anonymization of Large Datasets
+(How to Break Anonymity of the Netflix Prize Dataset)](https://arxiv.org/pdf/cs/0610105.pdf). You are not expected to go deep into the technical detail. The main point here is the possibility to break anonymity using machine learning techniques.
+
+    - Having read the above article, considering data processing technologies and machine learning: can personal data ever be really anonymised? Try to invent good ways to anonymise data with minimal loss of information in some example data science application where personal data needs to be shared.
