@@ -69,6 +69,8 @@ First, look up the ([European Data Protection Regulation](http://eur-lex.europa.
 
 3. Anonymisation & Pseudonymisation 
 
+> NOTE: THIS EXERCISE WILL POSSIBLY BE POSTPONED UNTIL NEXT WEEK. WE'LL INFORM YOU ABOUT THIS ON PIAZZA SOON.
+
     - What is the difference between anonymisation and pseudonymisation of personal data?
 
     - Take a look at the article [Robust De-anonymization of Large Datasets
