@@ -19,7 +19,7 @@ Unzip the `.zip` file you downloaded, and open a terminal in that directory.
     ```
     virtualenv -p python3 venv
     ```
-    to create a clean Python3 virtual environment for our new packages. If you don't have virtualenv installed, you might have to run `sudo pip3 install virtualenv` or `conda install virtualenv` if you are using Anaconda.
+    to create a clean Python3 virtual environment for our new packages. If you don't have virtualenv installed, you might have to run `sudo pip3 install virtualenv` or `conda install virtualenv` if you are using Anaconda.
 
 2. Activate the virtual envirnment by running 
     ```
