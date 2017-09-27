@@ -34,9 +34,9 @@ Unzip the `.zip` file you downloaded, and open a terminal in that directory.
 
 4. Next we'll install the virtualenv we created as a kernel into Jupyter, so that we can run our notebooks from it. Simply run
 
-```
-python -m ipykernel install --user --name venv
-```
+    ```
+    python -m ipykernel install --user --name venv
+    ```
 
 5. Now run `jupyter notebook` and a website in your browser should pop up. If it doesn't, check the link in the terminal output and open that in your browser.
 
