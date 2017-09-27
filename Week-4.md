@@ -46,6 +46,9 @@ Unzip the `.zip` file you downloaded, and open a terminal in that directory.
 
 # Exercise 3 - Privacy and Data Protection
 
+> NOTE: THIS EXERCISE WILL POSSIBLY BE POSTPONED UNTIL NEXT WEEK. WE'LL INFORM YOU ABOUT THIS ON PIAZZA SOON.
+
+
 First, look up the ([European Data Protection Regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679&from=en) ("GDPR"). Note that Articles 1-99 start on p. 32 of the document. We will refer to the articles and their parts by, e.g., "Art 6 (1) a) GDPR" which means Article 6 ("Lawfulness of processing"), first paragraph, item a in the GDPR.
 
 1. Valid Consent? 
@@ -68,8 +71,6 @@ First, look up the ([European Data Protection Regulation](http://eur-lex.europa.
     - Whether you get a response or not, think about how well your rights as a data subject are respected in practice. Your answer should again refer to specific articles and paragraphs of the GDPR.
 
 3. Anonymisation & Pseudonymisation 
-
-> NOTE: THIS EXERCISE WILL POSSIBLY BE POSTPONED UNTIL NEXT WEEK. WE'LL INFORM YOU ABOUT THIS ON PIAZZA SOON.
 
     - What is the difference between anonymisation and pseudonymisation of personal data?
 
