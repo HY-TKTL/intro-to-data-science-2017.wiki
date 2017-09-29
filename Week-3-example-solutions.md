@@ -1,4 +1,4 @@
-# Exercise 2 - HASYv2 Logistic Regressor & Dummy Classifier comparison
+# Exercise 2 - HASYv2 Logistic Regressor & Majority Classifier comparison
 ```
 import numpy as np
 import scipy.misc
