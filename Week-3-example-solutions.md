@@ -66,11 +66,11 @@ fig = plt.figure(9)
 k = 331 #hardcoded subplot code to generate 3x3 subplots using the loop
 
 for i in range(0, len(test_target)):
-    if(test_target[i]!=predicted1[i]):
+    if(test_target[i]!=predictedOvr[i]):
         im = test_data[i].reshape((32,32))
         ax = plt.subplot(k)
         ax.set_axis_off()
-        ax.title.set_text("Predicted: "+predicted1[i]+"("+test_target[i]+")")
+        ax.title.set_text("Predicted: "+predictedOvr[i]+"("+test_target[i]+")")
         plt.imshow(im)
 
         # again hardcoded so it breaks after we have eg 9 samples to show
