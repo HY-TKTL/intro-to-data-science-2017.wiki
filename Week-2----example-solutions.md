@@ -19,26 +19,22 @@ m_deck = df['Deck'].mode()[0]
 
 
 #2
-
 #prototype average passenger:
 average_joe = [892, m_surv, m_pcla, m_sex, m_age, m_sib, m_parc, m_fare, m_emba, m_deck]
 
-#prototype average survivor Jane (female) & average non-survivor Joe (male):
+#prototype average survivor Jane & average non-survivor Joe:
 survivors = df[df['Survived'] == 1]
 nonsurv = df[df['Survived'] == 0]
 
-survfemset = survivors[survivors['Sex'] == 0]	#female survivors set
-nonsurvmaleset = nonsurv[nonsurv['Sex'] == 1]	#male non-survivors set
+survivor_jane = [893, 1, survivors['Pclass'].mode()[0], survivors['Sex'].mode()[0],
+survivors['Age'].mean(), survivors['SibSp'].mean(),
+survivors['Parch'].mean(), survivors['Fare'].mean(),
+survivors['Embarked'].mode()[0], survivors['Deck'].mode()[0]]
 
-survivor_jane = [893, 1, survfemset['Pclass'].mode()[0], 0,
-survfemset['Age'].mean(), survfemset['SibSp'].mean(),
-survfemset['Parch'].mean(), survfemset['Fare'].mean(),
-survfemset['Embarked'].mode()[0], survfemset['Deck'].mode()[0]]
-
-nonsurvivor_joe = [894, 0, nonsurvmaleset['Pclass'].mode()[0], 1,
-nonsurvmaleset['Age'].mean(), nonsurvmaleset['SibSp'].mean(),
-nonsurvmaleset['Parch'].mean(), nonsurvmaleset['Fare'].mean(),
-nonsurvmaleset['Embarked'].mode()[0], nonsurvmaleset['Deck'].mode()[0]]
+nonsurvivor_joe = [894, 0, nonsurv['Pclass'].mode()[0], nonsurv['Sex'].mode()[0],
+nonsurv['Age'].mean(), nonsurv['SibSp'].mean(),
+nonsurv['Parch'].mean(), nonsurv['Fare'].mean(),
+nonsurv['Embarked'].mode()[0], nonsurv['Deck'].mode()[0]]
 ```
 Some example plots follow using matplotlib:
 
