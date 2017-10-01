@@ -82,3 +82,8 @@ plt.tight_layout()
 plt.show()
 ```
 ![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/wk3ex2.png)
+
+
+# Exercise 3
+
+Check out the Jupyter Notebook [here](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/exercise3.ipynb)
