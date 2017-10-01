@@ -10,7 +10,7 @@ _Thanks to Prof Jiaheng Lu for providing this assignment!_
 General instruction: In this exercise, you are supposed to use Hadoop to perform two table join with a
 large data set. We provide you the data sets. You may use the Ukko cluster (or other available computing
 machines) to run the programs. Please read the [instructions on Hadoop programming and WordCount
-example](https://www.cs.helsinki.fi/u/jilu/dataset/New_instructions-hadoop-programming.pdf).
+example](https://gist.github.com/xupefei/fd4a1131e49fe8ee153f9b819ea84c37). *Updated on October 1, 2017*
 
 Pay attention to the running time of your programs, the quality of the program
 code, and associated documentation. Make sure to find all correct results and then try to reduce the
