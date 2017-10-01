@@ -1,6 +1,6 @@
 # Exercise 1 - Titanic [part 2]
 
-```
+```python
 import pandas as pd
 
 #read in last week's output!
@@ -39,12 +39,12 @@ nonsurv['Embarked'].mode()[0], nonsurv['Deck'].mode()[0]]
 Some example plots follow using matplotlib:
 
 To run the following snippets, other than the needed libraries, import the filename of the above program as data, e.g. if you save it as header.py 
-```
+```python
 import header as data
 ```
 
 Stacked bar for passenger count by deck:
-```
+```python
 fig = plt.figure()
 ax = fig.add_subplot(111)
 ax.set_xlabel('Deck')
@@ -80,7 +80,7 @@ Like:
 ![](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/stacked_bars%20-%20count-by-sibsp.png)
 
 Scatter plot for age over fare (showing survivors/non-survivors) & comparison with the prototypes (average Joe, survivor Jane, non-survivor Joe):
-```
+```python
 fig = plt.figure()
 ax = fig.add_subplot(111)
 ax.set_xlabel('Age')
