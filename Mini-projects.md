@@ -41,7 +41,7 @@
 		     **One person per group votes and represents the whole group.**
                      Take any pick from: Chang, Ville, Johanna!
 
-3. Register to peergrade: Every student should go and register **as a student** here: [peergrade.io/join](peergrade.io/join) using the class code **GBCDW7**. After you have registered as a student, go on and form your               **group** on peergrade!
+3. Register to peergrade: Every student should go and register **as a student** here: [https://peergrade.io/join](peergrade.io/join) using the class code **GBCDW7**. After you have registered as a student, go on and form your               **group** on peergrade!
 
 4. Coming up with the topic:
 Brainstorm and research on the topic of your mini-project. 
