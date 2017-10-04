@@ -76,5 +76,10 @@ This week's assignment on the mini-projects is to have your topic submitted **as
 ***
 
 ### Instructions for Solo Project - exam
+Pretty much the same guidelines apply for you, except:
 
-* Your deadlines for submitting the topic outline are the same with the group projects, just use the assignment **"Solo Project - Create a topic"** 
+* Your deadlines for submitting the topic outline are the same with the group projects, but use the assignment **"Solo Project - Create a topic"**.
+
+* Please do not register to a coach via Doodle, or there won't be enough room for the groups to register there. Contact any coach and they can help you with any questions, unless they are completely packed with projects, in which case they will ask you to turn to another coach.
+
+* **More info on the exam and deadlines for the pitch TBA soon with another update! Stay tuned!**
