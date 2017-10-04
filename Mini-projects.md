@@ -1,5 +1,5 @@
 # Mini-project Instructions
-
+> 4/10 UPDATE: See below for instructions for Solo Projects-exam
 
 ### Overall Guidelines:
 
@@ -41,7 +41,7 @@
 		     **One person per group votes and represents the whole group.**
                      Take any pick from: Chang, Ville, Johanna!
 
-3. Register to peergrade: Every student should go and register **as a student** here: [https://peergrade.io/join](https://peergrade.io/join) using the class code **GBCDW7**. After you have registered as a student, go on and form your               **group** on peergrade!
+3. Register to peergrade: Every student should go and register **as a student** here: [https://peergrade.io/join](https://peergrade.io/join) using the class code **GBCDW7**. After you have registered as a student, go on and form your **group** on peergrade!
 
 4. Coming up with the topic:
 Brainstorm and research on the topic of your mini-project. 
@@ -71,4 +71,10 @@ You will find further below, some example mini-project topics, to get an idea of
 
 
 5. Submit your topic idea [deadline: 10/10]:
-This week's assignment on the mini-projects is to have your topic submitted **as a group** on peergrade **by 10/10**, so that the coaches can go over your proposals and give you some feedback on the outlined topics.  You will get the feedback on your outline within a couple of days, and then you'll be able to proceed with the development of your project!
+This week's assignment on the mini-projects is to have your topic submitted **as a group** on peergrade **by 10/10**, under the assignment **"Group Project - Create a topic"**, so that the coaches can go over your proposals and give you some feedback on the outlined topics.  You will get the feedback on your outline within a couple of days, and then you'll be able to proceed with the development of your project!
+
+***
+
+### Instructions for Solo Project - exam
+
+* Your deadlines for submitting the topic outline are the same with the group projects, just use the assignment **"Solo Project - Create a topic"** 
