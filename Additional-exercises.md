@@ -2,9 +2,9 @@ These exercises are for you to fill in for exercises that you may have missed. T
 
 These exercises can be returned at the remaining exercises sessions which will be otherwise used for Q&A about the miniprojects. You should make a **small report** about your additional exercise solutions which you can then print out and give to the TA to collect the points.
 
-You can get 5.5 exercise points (which will make 50% of your grade) in total: each of the four first weeks makes up one point, and week 5 (where there is only the GDPR exercise) will make 0.5 points. You get fractional points for each individual exercise. For example, on week 1 we had three exercises, so each of them gives you 0.333 points; on week 2 we had four exercises, so each of them gives you 0.25 points, etc.
+You can get 4.5 exercise points (which will make 50% of your grade) in total: each of the four first weeks makes up one point, and week 5 (where there is only the GDPR exercise) will make 0.5 points. You get fractional points for each individual exercise. For example, on week 1 we had three exercises, so each of them gives you 0.333 points; on week 2 we had four exercises, so each of them gives you 0.25 points, etc.
 
-The following additional exercises are each worth 0.5 points, so you can get max 1.5 exercise points on top of the points that you got from the regular exercises (max 5.5). The total maximum will be 5.5 in any case, so if you have completed all the regular exercises, these points will not add anything towards the grade -- in that case, you'd probably better focus on the miniproject instead.
+The following additional exercises are each worth 0.5 points, so you can get max 1.5 exercise points on top of the points that you got from the regular exercises (max 4.5). The total maximum will be 4.5 in any case, so if you have completed all the regular exercises, these points will not add anything towards the grade -- in that case, you'd probably better focus on the miniproject instead.
 
 # Additional Exercise 1 - GoT
 
@@ -17,6 +17,8 @@ Download the [Game of Thrones](https://www.kaggle.com/mylesoneill/game-of-throne
 3. Produce prototype or typical living and dead characters. Do such prototype cases exist in the data? 
 
 4. Describe them using various summary statistics and graphical displays.
+
+5. Repeat the same but instead of imputation, remove all records where at least one entry is missing. Compare the results. Which one do you think is a safer approach to handle missing data. Why?
 
 
 # Additional Exercise 2 - GIS
