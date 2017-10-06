@@ -40,4 +40,4 @@ Download the [TED Talks](https://www.kaggle.com/rounakbanik/ted-talks) dataset f
 
 5. You will probably notice that most of the tags are not useful in predicting the views and the ratings. You should use some kind of variable selection to prune the set of tags that are included in the model. You can use for example classical p-values or more modern [Lasso](https://en.wikipedia.org/wiki/Lasso_(statistics)) techniques. Which tags are the best predictors of each of the response variables?
 
-6. Produce summaries of your results. Could you recommend good tags for speakers targeting plenty of views and/or certain ratings?
+6. Produce summaries of your results. Could you recommend good tags -- or tags to avoid! -- for speakers targeting plenty of views and/or certain ratings?
