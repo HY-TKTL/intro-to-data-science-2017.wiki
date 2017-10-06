@@ -21,7 +21,7 @@ Download the [Game of Thrones](https://www.kaggle.com/mylesoneill/game-of-throne
 
 Using a GIS package, produce visualizations of some geographic data. Examples of nice geographic datasets include: [Crimes in Chicago](https://www.kaggle.com/currie32/crimes-in-chicago), [Pleiades](https://pleiades.stoa.org/downloads), [World Countries](https://github.com/mledoze/countries).
 
-1. In case of plain geographic data (such as the World Countries dataset), you should combine it with some additional data (such as CO2 emissions per country) to obtain some interesting content to visualize.
+1. In case of plain geographic data (such as the World Countries dataset), you should combine it with some additional data (such as CO2 emissions per country; it's your task to find such data somewhere) to obtain some interesting content to visualize.
 
 2. Produce various maps to visualize an interesting point in the data. That is, do not simply draw maps with some data, but try to find a surprising phenomenon in the data. Even better if you can dig deeper to find an explanation that explains the at-first-surprising phenomenon.
 
