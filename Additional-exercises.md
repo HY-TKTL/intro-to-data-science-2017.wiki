@@ -2,7 +2,7 @@ These exercises are for you to fill in for exercises that you may have missed. T
 
 These exercises can be returned at the remaining exercises sessions which will be otherwise used for Q&A about the miniprojects. You should make a **small report** about your additional exercise solutions which you can then print out and give to the TA to collect the points.
 
-You can get 5.5 exercise points (which will make 50% of your grade) in total: each of the four first weeks makes up one point, and week 5 (where there is only the GDPR exercise) will make 0.5 points. You get fractional points for having completed a part of the exercises. For example, on week 1 we had three exercises, so each of them gives you 0.333 points, etc.
+You can get 5.5 exercise points (which will make 50% of your grade) in total: each of the four first weeks makes up one point, and week 5 (where there is only the GDPR exercise) will make 0.5 points. You get fractional points for each individual exercise. For example, on week 1 we had three exercises, so each of them gives you 0.333 points, etc.
 
 The following additional exercises are each worth 0.5 points, so you can get max 1.5 exercise points on top of the points that you got from the regular exercises (max 5.5). The total maximum will be 5.5 in any case, so if you have completed all the regular exercises, these points will not add anything towards the grade -- in that case, you'd probably better focus on the miniproject instead.
 
