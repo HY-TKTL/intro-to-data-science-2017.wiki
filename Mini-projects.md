@@ -88,3 +88,13 @@ Concerning the Solo Project, pretty much the same guidelines apply for you, exce
 * REMEMBER TO REGISTER to the separate exam. The first separate exam is November 29, 2017. You must register at least **ten days** in advance to be able to take the exam. No late registration is allowed. (A university level rule.)
 
 * **More info on the exam and deadlines for the pitch TBA soon with another update! Stay tuned!**
+
+***
+
+### TA Contact Info
+
+* Chang: chra@cs.helsinki.fi
+
+* Ville-Veikko: ville-veikko.saari@helsinki.fi
+
+* Johanna: ioanna.bouri@helsinki.fi
