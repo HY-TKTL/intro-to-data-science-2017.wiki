@@ -1,6 +1,6 @@
 These exercises are for you to fill in for exercises that you may have missed. They are completely voluntary. You may choose to do any number (0-3) of them, and they will be added to you exercise points.
 
-These exercises can be returned at the remaining exercises sessions which will be otherwise used for Q&A about the miniprojects. You should make a **small report** about your additional exercise solutions which you can then print out and give to the TA to collect the points.
+These exercises can be returned at the remaining exercises sessions which will be otherwise used for Q&A about the miniprojects. You should make a **small report** about your additional exercise solutions which you can then print out and give to the TA to collect the points. The additional exercises can also be submitted by email to your exercise group TA. The strict **deadline** (either by paper or by email) is Thursday October 19, at 4.15pm. 
 
 You can get 4.5 exercise points (which will make 50% of your grade) in total: each of the four first weeks makes up one point, and week 5 (where there is only the GDPR exercise) will make 0.5 points. You get fractional points for each individual exercise. For example, on week 1 we had three exercises, so each of them gives you 0.333 points; on week 2 we had four exercises, so each of them gives you 0.25 points, etc.
 
