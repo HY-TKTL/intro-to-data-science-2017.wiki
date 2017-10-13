@@ -85,7 +85,7 @@ Concerning the Solo Project, pretty much the same guidelines apply for you, exce
 
 * Please do not register to a coach via Doodle, or there won't be enough room for the groups to register there. Contact any coach and they can help you with any questions, unless they are completely packed with projects, in which case they will ask you to turn to another coach.
 
-* THE PITCH SESSION FOR SOLOS will take place on November 1, 2017 12:00-14:00, room D122 in the Exactum building!
+* **THE PITCH SESSION FOR SOLOS will take place on November 1, 2017 12:00-14:00, room D122 in the Exactum building!**
 
 * REMEMBER TO REGISTER to the separate exam. The first separate exam is November 29, 2017. You must register at least **ten days** in advance to be able to take the exam. No late registration is allowed. (A university level rule.)
 
