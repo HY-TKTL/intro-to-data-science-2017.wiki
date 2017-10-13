@@ -1,5 +1,5 @@
 # Mini-project Instructions
-> 4/10 UPDATE: See below for instructions for Solo Projects-exam
+> 14/10 UPDATE: See below for instructions for Solo Projects-exam, date for pitch session/exam!
 
 ### Overall Guidelines:
 
@@ -85,9 +85,9 @@ Concerning the Solo Project, pretty much the same guidelines apply for you, exce
 
 * Please do not register to a coach via Doodle, or there won't be enough room for the groups to register there. Contact any coach and they can help you with any questions, unless they are completely packed with projects, in which case they will ask you to turn to another coach.
 
-* REMEMBER TO REGISTER to the separate exam. The first separate exam is November 29, 2017. You must register at least **ten days** in advance to be able to take the exam. No late registration is allowed. (A university level rule.)
+* THE PITCH SESSION FOR SOLOS will take place on November 1, 2017 12:00-14:00, room D122 in the Exactum building!
 
-* **More info on the exam and deadlines for the pitch TBA soon with another update! Stay tuned!**
+* REMEMBER TO REGISTER to the separate exam. The first separate exam is November 29, 2017. You must register at least **ten days** in advance to be able to take the exam. No late registration is allowed. (A university level rule.)
 
 ***
 
