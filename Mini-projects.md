@@ -91,6 +91,8 @@ Concerning the Solo Project, pretty much the same guidelines apply for you, exce
 
 ***
 
+***
+
 ### TA Contact Info
 
 * Chang: chra@cs.helsinki.fi
