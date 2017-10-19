@@ -1,5 +1,5 @@
 # Mini-project Instructions
-> 14/10 UPDATE: See below for instructions for Solo Projects-exam, date for pitch session/exam!
+> 19/10 UPDATE: We have added some new info regarding the Assessment Criteria to be taken into account. Take a look below!
 
 ### Overall Guidelines:
 
@@ -90,6 +90,16 @@ Concerning the Solo Project, pretty much the same guidelines apply for you, exce
 * REMEMBER TO REGISTER to the separate exam. The first separate exam is November 29, 2017. You must register at least **ten days** in advance to be able to take the exam. No late registration is allowed. (A university level rule.)
 
 ***
+### Assessment Criteria
+Some key-points to be taken into consideration for your work. [You will also review your peers' work according to these criteria, so pay close attention and keep notes at their pitch too!]
+* **Presentation and pitch:** This is the overall impression you get from the presentation of the problem and its solution. How clear is the problem description? Are the results communicated well? How convincing was the pitch? [depending on the topic's purpose]
+* **Value:** What is the value of the final deliverable? How useful are the results of the project?
+* **Effort:** Do you think there was a sufficient amount of work put into the project?
+* **Idea:** How original is the topic idea in your opinion? How useful/innovative is it? Could it have more applications than the one described in this case?
+* **Topic scope:** How suitable was this project for this course? Are all stages of the data life cycle taken into account?
+* **Actionable:** How actionable is the outcome? Could it be used in real life applications?
+* **Deliverables:** How understandable is it to your target group? How understandable is it to everyone? Could it stand alone without your pitch? Needs to describe what you did and how you did it in a **non-technical manner**.
+* **Project analysis:** Data wrangling, data analysis, communication of results will be taken into account, based on each project's topic. For example, the visualizations of a project: How well do the visualizations communicate the point made? Could correlations between other variables have clearer results etc
 
 ***
 
