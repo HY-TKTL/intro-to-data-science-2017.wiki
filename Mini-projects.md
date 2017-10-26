@@ -1,7 +1,8 @@
 # Mini-project Instructions
-> 26/10 UPDATE - PITCH SESSION LOCATION [groups]: 
+> 26/10 UPDATE - GROUP PITCH SESSION LOCATIONS [see right below]
+
 There will be 3 sessions running at the same time, in three rooms. You should show up at your coach's session:
-- Chang:  Exactum, CK112
+- Chang: Exactum, CK112
 - Ville-Veikko: Exactum, D122
 - Johanna: Exactum, D123
 
