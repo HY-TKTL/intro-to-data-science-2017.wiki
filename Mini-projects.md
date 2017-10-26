@@ -1,5 +1,9 @@
 # Mini-project Instructions
-> 19/10 UPDATE: We have added some new info regarding the Assessment Criteria to be taken into account. Take a look below!
+> 26/10 UPDATE - PITCH SESSION LOCATION [groups]: 
+There will be 3 sessions running at the same time, in three rooms. You should show up at your coach's session:
+- Chang:  Exactum, CK112
+- Ville-Veikko: Exactum, D122
+- Johanna: Exactum, D123
 
 ### Overall Guidelines:
 
