@@ -1,4 +1,4 @@
-Exercise 3 - Privacy and Data Protection
+# Exercise 3 - Privacy and Data Protection
 
 1. Valid Consent?
 
