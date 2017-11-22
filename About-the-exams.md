@@ -9,4 +9,4 @@ Here are some pieces of advice to those who complete the course by doing an indi
    - commenting on example visualizations
    - identifying suitable statistical techniques in particular scenarios
    - evaluating example cases in light of the data protection regulation (but you don't need to be able to recite the particular laws, regulations and articles that are relevant; it's enough to be able to know the basics)
-   - proposing a data science solution for a given problem (or to come up with the problem!)
+   - proposing a data science solution for a given problem (or coming up with the problem!)
