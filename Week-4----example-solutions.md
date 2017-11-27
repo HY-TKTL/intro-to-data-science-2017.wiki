@@ -2,6 +2,10 @@
 
   Here's [a link to an example solution](https://helsinkifi-my.sharepoint.com/personal/jilu_ad_helsinki_fi/_layouts/15/guestaccess.aspx?docid=13b95d9e566ba4a7f96e3307688977fb0&authkey=ASrwQw-yQG3KcwZW0xunALE) from Jiaheng.
 
+# Exercise 2 - Deep Learning 
+
+See [here](https://github.com/HY-TKTL/intro-to-data-science-2017/blob/master/Exercise%2B1%2B%2528solution%2529.md) for the solution.
+
 # Exercise 3 - Privacy and Data Protection
 
 1. Valid Consent?
